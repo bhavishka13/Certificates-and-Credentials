@@ -2,7 +2,7 @@ Forage Virtual Job Simulations
 
 This folder contains certificates and summaries of virtual job simulations I completed through Forage in December 2026.
 
-1. Commonwealth Bank – Introduction to Data Science
+*1. Commonwealth Bank – Introduction to Data Science*
 
 Completed: 6 December 2026
 
@@ -14,7 +14,7 @@ Completed: 6 December 2026
 
 Skills: Data Management, Data Engineering, Data Anonymisation, Database Design, Data Analysis.
 
-2. Deloitte Australia – Data Analytics
+*2. Deloitte Australia – Data Analytics*
 
 Completed: 6 December 2026
 
